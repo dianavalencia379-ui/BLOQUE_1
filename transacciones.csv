@@ -1,0 +1,4 @@
+Tipo,Ticker,Cantidad,Precio
+compra,AAPL,100,150
+venta,AAPL,50,175
+compra,MSFT,20,300
